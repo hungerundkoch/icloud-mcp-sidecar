@@ -5,7 +5,7 @@ Containerized iCloud Calendar MCP sidecar for **Der Koch / Hermes Agent**.
 It combines:
 
 - [ThomasCrouzet/icloud-mcp](https://github.com/ThomasCrouzet/icloud-mcp) `v0.4.1`
-- [Supergateway](https://github.com/supercorp-ai/supergateway) `3.2.0`
+- [Supergateway](https://github.com/supercorp-ai/supergateway) `4.4.0`
 
 `icloud-mcp` runs as a local stdio MCP server inside the container.
 Supergateway exposes it as Streamable HTTP for Hermes.
